@@ -28,3 +28,5 @@ Videos:
 [![Painting Example](https://i.imgur.com/19HAMKDl.mp4)<br/>*(click for video)*](https://i.imgur.com/19HAMKD.mp4)
 
 [![UV Painting Example](https://i.imgur.com/N49kDa3l.mp4)<br/>*(click for video)*](https://i.imgur.com/N49kDa3.mp4)
+
+[![Painting multiple material channels](https://i.imgur.com/UYZY02Nl.mp4)<br/>*(click for video)*](https://i.imgur.com/UYZY02N.mp4)
