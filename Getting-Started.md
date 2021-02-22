@@ -26,6 +26,14 @@ After installing the package, you can access the Coherence Settings window via *
 
 ![Coherence Settings Window](https://i.imgur.com/LrMRiWc.png)
 
+## Enable Unsafe Mode
+
+Coherence uses a number of low level features in C# for interoperability with Blender so you will need to enable unsafe code for your Unity project.
+
+In *File > Project Settings* go to the Player settings and enable `Allow 'unsafe' Code`:
+
+![Unity Project Settings Window](https://i.imgur.com/w0KuaUq.png)
+
 # Starting Coherence
 
 After installing into both Unity and Blender, you will need to "start" both ends to open a channel for communication. 
