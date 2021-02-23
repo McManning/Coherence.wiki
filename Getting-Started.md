@@ -23,7 +23,7 @@ These artifacts update whenever the master branch is pushed, which may include v
 
 ## Install Blender Addon
 
-Go to *Edit > Preferences > Add-ons* and click *Install*. Find the `blender-addon.zip` you downloaded and install.
+Go to *Edit > Preferences > Add-ons* and click *Install*. Select the `blender-addon.zip` you downloaded earlier.
 
 After installation make sure it's selected in the Add-ons UI.
 
