@@ -18,4 +18,4 @@ A short listing of various things that do not work, with some workarounds:
 * Bones/Armatures/weight painting is currently not supported (#23)
 * Transforms are weird in Unity as it currently (lazily) changes the up axis in Unity (#12)
 * Transitioning between Editor and Play mode in Unity will desync synced objects.
-    * For syncing during play mode, it is suggested to start play mode **before** enabling Coherence in Unity.
+    * If you want sync to work during play mode: start play mode **before** clicking Coherence's *Start* button in Unity.
