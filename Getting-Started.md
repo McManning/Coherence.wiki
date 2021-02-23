@@ -1,6 +1,6 @@
 # Installation
 
-Download artifacts [from the most recent build job](https://github.com/McManning/Coherence/actions?query=workflow%3A%22Build+Packages%22).
+For the latest (master) version download artifacts [from the most recent Build Packages job](https://github.com/McManning/Coherence/actions?query=workflow%3A%22Build+Packages%22).
 
 ## Install Blender Addon
 
