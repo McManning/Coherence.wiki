@@ -23,7 +23,7 @@ These artifacts update whenever the master branch is pushed, which may include v
 
 ## Install Blender Addon
 
-Go to *Edit > Preferences > Add-ons* and click *Install*. Select the `blender-addon.zip` you downloaded earlier.
+In Blender, go to *Edit > Preferences > Add-ons* and click *Install*. Select the `blender-addon.zip` you downloaded earlier.
 
 After installation make sure it's selected in the Add-ons UI.
 
@@ -37,7 +37,7 @@ If installation is successful, you should have a new Render Engine available und
 
 Unzip the `unity-package.zip` you downloaded.
 
-Go to *Window > Package Manager > + > Add package from disk* and select the package you just unzipped.
+In Unity, go to *Window > Package Manager > + > Add package from disk* and select the package you just unzipped.
 
 Alternatively, you can just unzip it right into the *Packages* directory of your project.
 
