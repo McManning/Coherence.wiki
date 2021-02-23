@@ -9,7 +9,7 @@ Outline:
 
 Image Dump:
 
-![Add new slot in Unity](https://i.imgur.com/NE6OD0F.png)
+![Add new slot in Unity](https://i.imgur.com/SDqWQQg.png)
 
 ![Create new image in Blender](https://i.imgur.com/X2FcFO5.png)
 
