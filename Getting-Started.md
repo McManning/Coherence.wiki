@@ -1,10 +1,29 @@
-# Installation
+- [Download](#download)
+  * [Stable Releases](#stable-releases)
+  * [Unstable (Latest)](#unstable--latest-)
+- [Installation](#installation)
+  * [Install Blender Addon](#install-blender-addon)
+  * [Install Unity Package](#install-unity-package)
+  * [Enable 'Unsafe' Code](#enable--unsafe--code)
+- [Starting Coherence](#starting-coherence)
 
-For the latest (master) version download artifacts [from the most recent Build Packages job](https://github.com/McManning/Coherence/actions?query=workflow%3A%22Build+Packages%22).
+# Download
+
+## Stable Releases
+
+Release packages are not available yet.
+
+## Unstable (Latest)
+
+Download artifacts [from the most recent Build Packages job](https://github.com/McManning/Coherence/actions?query=workflow%3A%22Build+Packages%22). 
+
+These artifacts update whenever the master branch is pushed, which may include various breaking changes or bugs. 
+
+# Installation
 
 ## Install Blender Addon
 
-Go to *Edit > Preferences > Add-ons* and click *Install*. Find the blender-addon.zip you downloaded and install.
+Go to *Edit > Preferences > Add-ons* and click *Install*. Find the `blender-addon.zip` you downloaded and install.
 
 After installation make sure it's selected in the Add-ons UI.
 
@@ -16,9 +35,11 @@ If installation is successful, you should have a new Render Engine available und
 
 ## Install Unity Package
 
-Unzip the unity-package.zip you downloaded.
+Unzip the `unity-package.zip` you downloaded.
 
 Go to *Window > Package Manager > + > Add package from disk* and select the package you just unzipped.
+
+Alternatively, you can just unzip it right into the *Packages* directory of your project.
 
 ![Unity Package Manager](https://i.imgur.com/YlppceL.png)
 
@@ -26,7 +47,7 @@ After installing the package, you can access the Coherence Settings window via *
 
 ![Coherence Settings Window](https://i.imgur.com/LrMRiWc.png)
 
-## Enable Unsafe Mode
+## Enable 'Unsafe' Code
 
 Coherence uses a number of low level features in C# for interoperability with Blender so you will need to enable unsafe code for your Unity project.
 
@@ -42,17 +63,17 @@ In Unity - this is done by clicking *Start* in the Coherence Settings window.
 
 ![Start Coherence in Unity](https://i.imgur.com/iuSVJpE.png)
 
-In Blender - you need to select the Coherence render engine in *Render Properties* and then click the *Start* button:
+In Blender - select the Coherence render engine in *Render Properties* and then click the *Start Coherence* button:
 
 ![Start Coherence in Blender](https://i.imgur.com/xsc4Jky.png)
 
-The render from Unity will only work when you are using either the Material Preview or Render Preview of your viewport. Click on either of these to activate the render engine:
+The render from Unity will only display in your viewport when you are using either the Material Preview or Render Preview mode. Click on either of these to activate the render engine:
 
 ![Viewport Shading UI](https://i.imgur.com/o1ex6nE.png)
 
-If everything works as intended, you should see the Unity scene, including your objects, synced up into the Blender viewport:
+If everything works as intended you should see the Unity scene, including your objects, synced up into the Blender viewport:
 
 ![Blender Viewport Render](https://i.imgur.com/78fkHIA.png)
 
-
+Check out the [Table of Contents](https://github.com/McManning/Coherence/wiki) of this wiki for various features you can start playing around with.
 
