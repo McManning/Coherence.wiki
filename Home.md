@@ -1,3 +1,4 @@
+# WARNING: This wiki is incomplete and for the legacy version of Coherence at `cs-legacy/main`. New docs coming... eventually
 
 # Table of Contents
 
